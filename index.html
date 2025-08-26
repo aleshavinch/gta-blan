@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Life Game Demo</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="tabs">
+    <button class="tab-button" onclick="openTab('tasks')">Задачи</button>
+    <button class="tab-button" onclick="openTab('map')">Карта</button>
+    <button class="tab-button" onclick="openTab('profile')">Профиль</button>
+</div>
+
+<div id="tasks" class="tab-content">
+    <div class="task-category">
+        <h3>Основные</h3>
+        <ul id="main-tasks"></ul>
+    </div>
+    <div class="task-category">
+        <h3>Дополнительные</h3>
+        <ul id="extra-tasks"></ul>
+    </div>
+    <div class="task-category">
+        <h3>Интересные</h3>
+        <ul id="fun-tasks"></ul>
+    </div>
+    <button onclick="addTask()">Добавить задачу</button>
+</div>
+
+<div id="map" class="tab-content" style="display:none;">
+    <div class="map-container">
+        <img src="map.jpg" alt="Map" class="map-image">
+        <div class="map-marker main" style="top:50px; left:100px;">МАШИНА</div>
+        <div class="map-marker extra" style="top:150px; left:200px;">магазин</div>
+        <div class="map-marker fun" style="top:250px; left:300px;">?</div>
+    </div>
+</div>
+
+<div id="profile" class="tab-content" style="display:none;">
+    <h3>Уровень: <span id="level">1</span></h3>
+    <div class="progress-bar">
+        <div class="progress" style="width:20%"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
